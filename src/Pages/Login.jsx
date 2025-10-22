@@ -1,11 +1,13 @@
 import React, { use, useState } from "react";
-import { NavLink, useNavigate } from "react-router";
+import { NavLink, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../Context/AuthContext";
 
 const Login = () => {
   const { userLogin, loginWithGoogle, setUser } = use(AuthContext);
-  const navigate = useNavigate();
   const [error, setError] = useState("");
+  const navigate = useNavigate();
+  const location = useLocation();
+  console.log(location);
 
   const handleLoginWithGoogle = () => {
     setError("");
@@ -13,7 +15,7 @@ const Login = () => {
       .then((res) => {
         const user = res.user;
         setUser(user);
-        navigate("/");
+        navigate(`${location.state ? location.state : "/"}`);
       })
       .catch((error) => {
         const errorCode = error.code;
@@ -36,7 +38,7 @@ const Login = () => {
         console.log(user);
         e.target.reset();
 
-        // Navigate(`${location.state ? location.state : "/"}`);
+        navigate(`${location.state ? location.state : "/"}`);
       })
       .catch((error) => {
         const errorCode = error.code;

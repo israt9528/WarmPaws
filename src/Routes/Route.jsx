@@ -4,6 +4,8 @@ import Home from "../Pages/Home";
 import Authentication from "../Pages/Authentication";
 import Login from "../Pages/Login";
 import Signup from "../Pages/Signup";
+import PrivateRoute from "./PrivateRoute";
+import ServiceDetails from "../Components/ServiceDetails/ServiceDetails";
 
 export const router = createBrowserRouter([
   {
@@ -22,6 +24,15 @@ export const router = createBrowserRouter([
       {
         path: "signup",
         Component: Signup,
+      },
+      {
+        path: "serviceDetails/:id",
+        element: (
+          <PrivateRoute>
+            <ServiceDetails></ServiceDetails>
+          </PrivateRoute>
+        ),
+        loader: () => fetch("/petCareService.json"),
       },
     ],
   },

@@ -1,6 +1,6 @@
 import React, { use } from "react";
 import logo from "../../assets/logo.jpg";
-import { NavLink } from "react-router";
+import { Link, NavLink } from "react-router";
 import { FaUserCircle } from "react-icons/fa";
 import { AuthContext } from "../../Context/AuthContext";
 
@@ -91,9 +91,9 @@ const Navbar = () => {
               Logout
             </button>
           ) : (
-            <NavLink to="/login" className="btn text-lg ml-3">
+            <Link to="/login" className="btn text-lg ml-3">
               Login
-            </NavLink>
+            </Link>
           )}
         </div>
       </div>

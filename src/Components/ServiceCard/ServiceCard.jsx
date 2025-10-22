@@ -1,9 +1,10 @@
 import React from "react";
 import { IoStar, IoStarHalf } from "react-icons/io5";
+import { Link } from "react-router";
 
 const ServiceCard = ({ service }) => {
   // console.log(service);
-  const { image, serviceName, rating, price } = service;
+  const { image, serviceName, rating, price, serviceId } = service;
 
   return (
     <div className="card p-5 shadow hover:scale-105 transition duration-200">
@@ -21,7 +22,12 @@ const ServiceCard = ({ service }) => {
           <IoStarHalf color="orange" size={20} /> {rating}
         </span>
       </div>
-      <button className="btn w-fit mt-5 mx-auto">View Details</button>
+      <Link
+        to={`/serviceDetails/${serviceId}`}
+        className="btn w-fit mt-5 mx-auto"
+      >
+        View Details
+      </Link>
     </div>
   );
 };
