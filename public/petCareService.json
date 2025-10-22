@@ -1,0 +1,74 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Winter Coat Fitting for Dogs",
+    "providerName": "PawCare Studio",
+    "providerEmail": "info@pawcare.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Custom coat fitting and warm outfit options to keep your dog comfortable in the cold.",
+    "image": "https://i.ibb.co.com/cS9vVZ24/70f0e39e3ac38ac285d9da02fc2e1739.jpg",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Winter Grooming & Paw Treatment",
+    "providerName": "CozyPets Grooming",
+    "providerEmail": "hello@cozypets.com",
+    "price": 30,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Professional grooming with moisturizing paw balm and winter-safe shampoo.",
+    "image": "https://i.ibb.co.com/RGPzh1WW/e9b1140f13b5f0b67fd9768909a93731.jpg",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 3,
+    "serviceName": "Luxury Winter Spa for Cats",
+    "providerName": "FurWellness Hub",
+    "providerEmail": "contact@furwellness.com",
+    "price": 40,
+    "rating": 4.7,
+    "slotsAvailable": 5,
+    "description": "A full spa experience with heated towels, gentle massage, and fur hydration treatment for cats.",
+    "image": "https://i.ibb.co.com/kg36wQ03/7549f17e729fe2225d910b2138bb589f.jpg",
+    "category": "Spa"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Pet Winter Photography Session",
+    "providerName": "HappyTails Studio",
+    "providerEmail": "studio@happytails.com",
+    "price": 50,
+    "rating": 4.9,
+    "slotsAvailable": 2,
+    "description": "Capture adorable winter memories with your pet in a cozy studio or snowy outdoor setup.",
+    "image": "https://i.ibb.co.com/7d5dMhHs/3365320bc6ea80c63284c2a12bcaa95c.jpg",
+    "category": "Photography"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Heated Bed Setup & Comfort Check",
+    "providerName": "WarmNest Pets",
+    "providerEmail": "support@warmnest.com",
+    "price": 35,
+    "rating": 4.8,
+    "slotsAvailable": 6,
+    "description": "We install and adjust heated pet beds for ultimate comfort and safety during winter.",
+    "image": "https://i.ibb.co.com/whF1WSSg/b7e4683c104d06ce2bbaa64204817bd7.jpg",
+    "category": "Comfort"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Winter Health Checkup",
+    "providerName": "SnowPaws Vet Clinic",
+    "providerEmail": "care@snowpaws.com",
+    "price": 45,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Comprehensive health checkup for pets including skin, coat, and joint care during the cold season.",
+    "image": "https://i.ibb.co.com/HpYZcBR1/2bfda56221f46fddfe2b1c0f8214bf51.jpg",
+    "category": "Health"
+  }
+]
