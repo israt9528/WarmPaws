@@ -6,6 +6,7 @@ import Login from "../Pages/Login";
 import Signup from "../Pages/Signup";
 import PrivateRoute from "./PrivateRoute";
 import ServiceDetails from "../Components/ServiceDetails/ServiceDetails";
+import MyProfile from "../Pages/MyProfile";
 
 export const router = createBrowserRouter([
   {
@@ -33,6 +34,10 @@ export const router = createBrowserRouter([
           </PrivateRoute>
         ),
         loader: () => fetch("/petCareService.json"),
+      },
+      {
+        path: "myProfile",
+        Component: MyProfile,
       },
     ],
   },
