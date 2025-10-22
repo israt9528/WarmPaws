@@ -1,7 +1,58 @@
-import React from "react";
-import { NavLink } from "react-router";
+import React, { use, useState } from "react";
+import { NavLink, useNavigate } from "react-router";
+import { AuthContext } from "../Context/AuthContext";
+import { p } from "framer-motion/client";
 
 const Signup = () => {
+  const { createUser, setUser, updateUser } = use(AuthContext);
+
+  const [error, setError] = useState("");
+
+  const navigate = useNavigate();
+
+  const handleSignup = (e) => {
+    e.preventDefault();
+    const email = e.target.email.value;
+    const password = e.target.password.value;
+    const name = e.target.name.value;
+    const photoURL = e.target.photoURL.value;
+
+    console.log(email, password);
+
+    const casePattern = /^(?=.*[A-Z])(?=.*[a-z]).*$/;
+    const lengthPattern = /^.{6,}$/;
+    setError("");
+    if (!casePattern.test(password)) {
+      setError("Password must have an upperCase & a lowerCase character!!");
+      return;
+    } else if (!lengthPattern.test(password)) {
+      setError("Password length must be at least 6 character!!");
+      return;
+    }
+
+    setError("");
+
+    createUser(email, password)
+      .then((res) => {
+        const user = res.user;
+        updateUser({ displayName: name, photoURL: photoURL })
+          .then(() => {
+            setUser({ ...user, displayName: name, photoURL: photoURL });
+            navigate("/");
+          })
+          .catch((error) => {
+            console.log(error);
+            setUser(user);
+          });
+      })
+      .catch((error) => {
+        const errorCode = error.code;
+        const errorMessage = error.message;
+        // alert(errorCode, errorMessage);
+        setError(errorMessage, errorCode);
+      });
+  };
+
   return (
     <div>
       <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto my-30 p-5">
@@ -10,7 +61,7 @@ const Signup = () => {
         </h1>
 
         <div className="card-body">
-          <form>
+          <form onSubmit={handleSignup}>
             <fieldset className="fieldset">
               <label className="label">Your Name</label>
               <input
@@ -33,6 +84,7 @@ const Signup = () => {
                 name="email"
                 className="input"
                 placeholder="Enter your email"
+                required
               />
               <label className="label">Password</label>
               <input
@@ -40,6 +92,7 @@ const Signup = () => {
                 name="password"
                 className="input"
                 placeholder="Type password"
+                required
               />
 
               <button className="btn btn-neutral mt-4">SignUp</button>
@@ -75,6 +128,7 @@ const Signup = () => {
               </button>
             </fieldset>
           </form>
+          {error && <p className="text-red-500">{error}</p>}
           <p>
             Already Have an Account? Please{" "}
             <NavLink
