@@ -1,7 +1,50 @@
-import React from "react";
-import { NavLink } from "react-router";
+import React, { use, useState } from "react";
+import { NavLink, useNavigate } from "react-router";
+import { AuthContext } from "../Context/AuthContext";
 
 const Login = () => {
+  const { userLogin, loginWithGoogle, setUser } = use(AuthContext);
+  const navigate = useNavigate();
+  const [error, setError] = useState("");
+
+  const handleLoginWithGoogle = () => {
+    setError("");
+    loginWithGoogle()
+      .then((res) => {
+        const user = res.user;
+        setUser(user);
+        navigate("/");
+      })
+      .catch((error) => {
+        const errorCode = error.code;
+        const errorMessage = error.message;
+        setError(errorMessage, errorCode);
+      });
+  };
+
+  const handleLogin = (e) => {
+    e.preventDefault();
+    const email = e.target.email.value;
+    const password = e.target.password.value;
+
+    setError("");
+
+    userLogin(email, password)
+      .then((userCredential) => {
+        // Signed in
+        const user = userCredential.user;
+        console.log(user);
+        e.target.reset();
+
+        // Navigate(`${location.state ? location.state : "/"}`);
+      })
+      .catch((error) => {
+        const errorCode = error.code;
+        // const errorMessage = error.message;
+        setError(errorCode);
+      });
+  };
+
   return (
     <div>
       <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto my-30 p-5">
@@ -10,7 +53,7 @@ const Login = () => {
         </h1>
 
         <div className="card-body">
-          <form>
+          <form onSubmit={handleLogin}>
             <fieldset className="fieldset">
               <label className="label">Email</label>
               <input
@@ -30,7 +73,10 @@ const Login = () => {
                 <a className="link link-hover">Forgot password?</a>
               </div>
               <button className="btn btn-neutral mt-4">Login</button>
-              <button className="btn bg-white text-black border-[#e5e5e5]">
+              <button
+                onClick={handleLoginWithGoogle}
+                className="btn bg-white text-black border-[#e5e5e5]"
+              >
                 <svg
                   aria-label="Google logo"
                   width="16"
@@ -62,6 +108,8 @@ const Login = () => {
               </button>
             </fieldset>
           </form>
+          {error && <p className="text-red-500">{error}</p>}
+
           <p>
             New to our website? Please{" "}
             <NavLink

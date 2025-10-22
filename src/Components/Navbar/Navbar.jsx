@@ -1,9 +1,24 @@
-import React from "react";
+import React, { use } from "react";
 import logo from "../../assets/logo.jpg";
 import { NavLink } from "react-router";
 import { FaUserCircle } from "react-icons/fa";
+import { AuthContext } from "../../Context/AuthContext";
 
 const Navbar = () => {
+  const { user, userLogout } = use(AuthContext);
+
+  const handleLogout = () => {
+    userLogout()
+      .then(() => {
+        console.log("You logged out successfully");
+      })
+      .catch((error) => {
+        const errorCode = error.code;
+        const errorMessage = error.message;
+        console.log(errorCode, errorMessage);
+      });
+  };
+
   const links = (
     <>
       <div className="font-semibold text-base flex gap-8">
@@ -62,10 +77,24 @@ const Navbar = () => {
           <ul className="menu menu-horizontal px-1">{links}</ul>
         </div>
         <div className="navbar-end">
-          <FaUserCircle size={32} />
-          <NavLink to="/login" className="btn text-lg ml-3">
-            Login
-          </NavLink>
+          {user ? (
+            <img
+              className="w-10 h-10 rounded-full"
+              src={user.photoURL}
+              alt=""
+            />
+          ) : (
+            <FaUserCircle size={32} />
+          )}
+          {user ? (
+            <button onClick={handleLogout} className="btn text-lg ml-3">
+              Logout
+            </button>
+          ) : (
+            <NavLink to="/login" className="btn text-lg ml-3">
+              Login
+            </NavLink>
+          )}
         </div>
       </div>
     </div>

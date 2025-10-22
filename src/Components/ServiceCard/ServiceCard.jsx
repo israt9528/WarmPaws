@@ -2,7 +2,7 @@ import React from "react";
 import { IoStar, IoStarHalf } from "react-icons/io5";
 
 const ServiceCard = ({ service }) => {
-  console.log(service);
+  // console.log(service);
   const { image, serviceName, rating, price } = service;
 
   return (

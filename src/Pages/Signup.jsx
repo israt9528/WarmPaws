@@ -1,14 +1,28 @@
 import React, { use, useState } from "react";
 import { NavLink, useNavigate } from "react-router";
 import { AuthContext } from "../Context/AuthContext";
-import { p } from "framer-motion/client";
 
 const Signup = () => {
-  const { createUser, setUser, updateUser } = use(AuthContext);
+  const { createUser, setUser, updateUser, loginWithGoogle } = use(AuthContext);
 
   const [error, setError] = useState("");
 
   const navigate = useNavigate();
+
+  const handleLoginWithGoogle = () => {
+    setError("");
+    loginWithGoogle()
+      .then((res) => {
+        const user = res.user;
+        setUser(user);
+        navigate("/");
+      })
+      .catch((error) => {
+        const errorCode = error.code;
+        const errorMessage = error.message;
+        setError(errorMessage, errorCode);
+      });
+  };
 
   const handleSignup = (e) => {
     e.preventDefault();
@@ -41,9 +55,10 @@ const Signup = () => {
             navigate("/");
           })
           .catch((error) => {
-            console.log(error);
+            setError(error.errorMessage);
             setUser(user);
           });
+        e.target.reset();
       })
       .catch((error) => {
         const errorCode = error.code;
@@ -96,7 +111,10 @@ const Signup = () => {
               />
 
               <button className="btn btn-neutral mt-4">SignUp</button>
-              <button className="btn bg-white text-black border-[#e5e5e5]">
+              <button
+                onClick={handleLoginWithGoogle}
+                className="btn bg-white text-black border-[#e5e5e5]"
+              >
                 <svg
                   aria-label="Google logo"
                   width="16"
