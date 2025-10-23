@@ -38,7 +38,7 @@ const Login = () => {
       .then((userCredential) => {
         // Signed in
         const user = userCredential.user;
-        console.log(user);
+        // console.log(user);
         e.target.reset();
 
         navigate(`${location.state ? location.state : "/"}`);

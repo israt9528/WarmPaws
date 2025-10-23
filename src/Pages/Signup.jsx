@@ -34,8 +34,6 @@ const Signup = () => {
     const name = e.target.name.value;
     const photoURL = e.target.photoURL.value;
 
-    console.log(email, password);
-
     const casePattern = /^(?=.*[A-Z])(?=.*[a-z]).*$/;
     const lengthPattern = /^.{6,}$/;
     setError("");

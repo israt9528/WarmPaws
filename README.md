@@ -1,16 +1,33 @@
-# React + Vite
+# Project name: WarmPaws– Pet Care in Winter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Purpose :
 
-Currently, two official plugins are available:
+The main purpose of WarmPaws – Pet Care in Winter is to create a warm, friendly, and reliable digital space for pet owners who want to take extra care of their furry friends during the cold season. Many pets face challenges in winter, such as dry skin, cold-related illnesses, and discomfort due to low temperatures. WarmPaws helps pet owners overcome these problems by offering a simple platform where they can explore various winter care services — from grooming and coat fittings to health checkups and safe sitting options.
+This website not only connects users with trusted pet care providers but also educates them about proper winter care practices through helpful tips and expert advice. By combining essential features like service browsing, online booking, authentication, and profile management, WarmPaws ensures that pet owners have everything they need in one place.
+The project aims to promote pet safety, comfort, and well-being during harsh weather while providing a modern, easy-to-use, and responsive experience for users. Ultimately, WarmPaws serves as a cozy online companion that supports responsible pet care and builds a stronger bond between pets and their owners throughout the winter season.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## live URL: https://warmpaws-pet-care-in-win-94c91.web.app/
 
-## React Compiler
+## key features:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1.Easy-to-Use Website
+2.Winter Pet Services
+3.Online Booking Services
+4.Secure Login & Signup
+5.Helpful Pet Care Tips
+6.Expert Vet Advice
 
-## Expanding the ESLint configuration
+## npm packages I have used:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1.  "animate.css"
+2.  "aos": "
+3.  "daisyui"
+4.  "firebase"
+5.  "framer-motion"
+6.  "react": "
+7.  "react-dom": "
+8.  "react-hot-toast"
+9.  "react-icons"
+10. "react-router"
+    11."swiper"
+    12."tailwindcss"

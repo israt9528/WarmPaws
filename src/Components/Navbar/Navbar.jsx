@@ -3,6 +3,7 @@ import logo from "../../assets/logo.jpg";
 import { Link, NavLink } from "react-router";
 import { FaUserCircle } from "react-icons/fa";
 import { AuthContext } from "../../Context/AuthContext";
+import toast, { Toaster } from "react-hot-toast";
 
 const Navbar = () => {
   const { user, userLogout } = use(AuthContext);
@@ -10,12 +11,12 @@ const Navbar = () => {
   const handleLogout = () => {
     userLogout()
       .then(() => {
-        console.log("You logged out successfully");
+        // console.log("You logged out successfully");
       })
       .catch((error) => {
         const errorCode = error.code;
         const errorMessage = error.message;
-        console.log(errorCode, errorMessage);
+        toast.error(errorMessage, errorCode);
       });
   };
 
@@ -120,6 +121,7 @@ const Navbar = () => {
           )}
         </div>
       </div>
+      <Toaster></Toaster>
     </div>
   );
 };
