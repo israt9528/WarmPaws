@@ -14,8 +14,10 @@ const ServiceDetails = () => {
   }, [data, id]);
 
   return (
-    <div className="mt-10">
-      <h1 className="text-5xl font-bold text-center">Service Details</h1>
+    <div className="mt-10 bg-[#fdfaf8]">
+      <h1 className="text-[#4e312d] text-5xl font-bold text-center">
+        Service Details
+      </h1>
       <div>
         {serviceDetails.map((service) => (
           <DetailsCard key={service.serviceId} service={service}></DetailsCard>

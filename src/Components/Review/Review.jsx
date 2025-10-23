@@ -36,9 +36,9 @@ const reviews = [
 
 const Review = () => {
   return (
-    <section className="py-16 px-4 md:px-8 lg:px-16 bg-white text-center">
-      <h2 className="text-3xl md:text-4xl font-bold mb-12 text-gray-900">
-        Pet parents love <span className="text-primary">WarmPaws</span>
+    <section className="py-16 px-4 md:px-8 lg:px-16 text-center">
+      <h2 className="text-[#4e312d] text-3xl md:text-4xl font-bold mb-12 ">
+        Pet parents love <span className="text-[#db5502]">WarmPaws</span>
       </h2>
 
       {/* Review grid */}
@@ -46,7 +46,7 @@ const Review = () => {
         {reviews.map((r, i) => (
           <div
             key={i}
-            className="card bg-base-100 border shadow-sm hover:shadow-md transition-all duration-300 p-5 text-left rounded-xl"
+            className="card bg-base-100 border border-[#e0dad9] shadow-sm hover:shadow-lg transition-all duration-300 p-5 text-left rounded-xl"
           >
             <div className="flex items-center gap-3 mb-3">
               <img

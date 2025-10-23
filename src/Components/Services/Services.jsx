@@ -7,11 +7,11 @@ const Services = () => {
 
   return (
     <div className="w-10/12 mx-auto py-20">
-      <h1 className="text-4xl md:text-5xl font-semibold text-center">
+      <h1 className="text-4xl md:text-5xl font-semibold text-center text-[#4e312d]">
         Popular Winter Care Services
       </h1>
 
-      <p className="text-base md:text-lg font-medium text-center mt-5 max-w-3xl mx-auto">
+      <p className="text-base md:text-lg font-medium text-center mt-5 max-w-3xl mx-auto text-[#aa9997]">
         Welcome to WarmPaws, your trusted partner in pet care! We believe every
         pet deserves love, comfort, and the best care possible. Our platform
         offers everything pet owners need — from expert advice on nutrition,

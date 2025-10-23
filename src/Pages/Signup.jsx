@@ -78,10 +78,10 @@ const Signup = () => {
   };
 
   return (
-    <div>
-      <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto my-30 p-5">
-        <h1 className="text-5xl font-bold text-center">
-          Signup <span className="text-2xl">for free!</span>
+    <div className="bg-[#fdfaf8] py-30">
+      <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto p-5">
+        <h1 className="text-[#4e312d]  text-5xl font-bold text-center">
+          Signup <span className="text-2xl text-[#aa9997]">for free!</span>
         </h1>
 
         <div className="card-body">
@@ -129,7 +129,9 @@ const Signup = () => {
                 </button>
               </div>
 
-              <button className="btn btn-neutral mt-4">SignUp</button>
+              <button className="btn mt-4 bg-[#4e312d] text-white">
+                SignUp
+              </button>
               <button
                 onClick={handleLoginWithGoogle}
                 className="btn bg-white text-black border-[#e5e5e5]"
@@ -166,7 +168,7 @@ const Signup = () => {
             </fieldset>
           </form>
           {error && <p className="text-red-500">{error}</p>}
-          <p>
+          <p className="text-[#4e312d] ">
             Already Have an Account? Please{" "}
             <NavLink
               className="text-blue-500 hover:text-blue-700 hover:underline"

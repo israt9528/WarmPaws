@@ -28,10 +28,10 @@ const ForgetPassword = () => {
       });
   };
   return (
-    <div>
-      <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto my-30 p-5">
-        <h1 className="text-5xl font-bold text-center">
-          Reset <span className="text-2xl">your password!</span>
+    <div className="bg-[#fdfaf8] py-30">
+      <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto p-5">
+        <h1 className="text-[#4e312d] text-5xl font-bold text-center">
+          Reset <span className="text-2xl text-[#aa9997]">your password!</span>
         </h1>
 
         <div className="card-body">
@@ -45,7 +45,9 @@ const ForgetPassword = () => {
                 className="input"
                 placeholder="Enter your email"
               />
-              <button className="btn btn-neutral mt-4">Reset Password</button>
+              <button className="btn mt-4 bg-[#4e312d] text-white">
+                Reset Password
+              </button>
             </fieldset>
           </form>
         </div>

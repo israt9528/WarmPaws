@@ -5,11 +5,11 @@ import { FaFacebook, FaInstagram, FaPhoneAlt, FaTwitter } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <div className="p-16 pb-0 max-lg:p-5 bg-[#03032a] text-white">
+    <div className="p-16 pb-0 max-lg:p-5 bg-[#271300] text-white">
       <div className="w-11/12 mx-auto flex max-md:flex-col max-md:gap-8 mb-10">
-        <div>
+        <div className="text-[#fee2d1]">
           <a className=" text-2xl font-medium mr-20">
-            <img className="w-20 h-20 mb-3 rounded-full" src={logo} alt="" />
+            <img className="w-20 h-20 mb-3 rounded-full  " src={logo} alt="" />
             WarmPaws - <br /> Pet Care in Winter
           </a>
         </div>

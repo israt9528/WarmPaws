@@ -36,37 +36,37 @@ const DetailsCard = ({ service }) => {
 
           {/* Content Section */}
           <div className="p-5 sm:p-8 flex flex-col justify-center">
-            <h2 className="text-3xl sm:text-4xl font-bold text-primary mb-3">
+            <h2 className="text-3xl sm:text-4xl font-bold text-[#d72f05e3] mb-3">
               {serviceName}
             </h2>
 
-            <p className="text-gray-600 mb-5 text-sm sm:text-base leading-relaxed">
+            <p className="text-[#786b69]  mb-5 text-sm sm:text-base leading-relaxed">
               {description}
             </p>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm sm:text-base">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm sm:text-base text-[#937a77] ">
               <p>
-                <span className="font-semibold text-gray-800">Category:</span>{" "}
+                <span className="font-semibold  text-[#3e1f01]">Category:</span>{" "}
                 {category}
               </p>
               <p>
-                <span className="font-semibold text-gray-800">Provider:</span>{" "}
+                <span className="font-semibold  text-[#3e1f01]">Provider:</span>{" "}
                 {providerName}
               </p>
               <p>
-                <span className="font-semibold text-gray-800">Email:</span>{" "}
+                <span className="font-semibold  text-[#3e1f01]">Email:</span>{" "}
                 {providerEmail}
               </p>
               <p>
-                <span className="font-semibold text-gray-800">Price:</span> $
+                <span className="font-semibold  text-[#3e1f01]">Price:</span> $
                 {price}
               </p>
               <p>
-                <span className="font-semibold text-gray-800">Rating:</span> ⭐{" "}
-                {rating}
+                <span className="font-semibold  text-[#3e1f01]">Rating:</span>{" "}
+                ⭐ {rating}
               </p>
               <p>
-                <span className="font-semibold text-gray-800">
+                <span className="font-semibold text-[#3e1f01]">
                   Slots Available:
                 </span>{" "}
                 {slotsAvailable}
@@ -75,7 +75,7 @@ const DetailsCard = ({ service }) => {
             {/* Book Service Form */}
             <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mt-5">
               <div className="card-body">
-                <h2 className="text-2xl font-medium text-center">
+                <h2 className="text-2xl font-medium text-center text-[#3e1f01]">
                   Book Service
                 </h2>
                 <form onSubmit={handleSubmit}>
@@ -93,7 +93,7 @@ const DetailsCard = ({ service }) => {
                       placeholder="Enter your email"
                     />
 
-                    <button className="btn btn-neutral mt-4 w-fit">
+                    <button className="btn mt-4 w-fit bg-[#da945a] text-white">
                       Book Now
                     </button>
                   </fieldset>

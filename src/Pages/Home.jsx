@@ -7,7 +7,7 @@ import Review from "../Components/Review/Review";
 
 const Home = () => {
   return (
-    <div>
+    <div className="bg-[#fdfaf8]">
       <section>
         <HeroSlider></HeroSlider>
       </section>

@@ -21,7 +21,7 @@ const Navbar = () => {
 
   const links = (
     <>
-      <div className="font-semibold text-base flex gap-8">
+      <div className="font-semibold text-base flex gap-8 text-[#aea6a6]">
         <NavLink to="/">
           <li>Home</li>
         </NavLink>
@@ -37,7 +37,7 @@ const Navbar = () => {
 
   return (
     <div>
-      <div className="navbar bg-base-100 shadow-sm lg:px-10">
+      <div className="navbar bg-[#faeee3] shadow-sm lg:px-10">
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -64,9 +64,9 @@ const Navbar = () => {
               {links}
             </ul>
           </div>
-          <a className="max-md:btn flex font-bold border-0 bg-none p-0 text-xl max-md:text-lg">
+          <a className="max-md:btn flex font-bold border-0 bg-none p-0 text-xl max-md:text-lg text-[#db5502]">
             <img
-              className="w-14 h-14 mr-2 max-md:w-12 max-md:h-12"
+              className="w-14 h-14 mr-2 max-md:w-12 max-md:h-12 rounded-full"
               src={logo}
               alt=""
             />
@@ -104,11 +104,17 @@ const Navbar = () => {
           )}
 
           {user ? (
-            <button onClick={handleLogout} className="btn text-lg ml-3">
+            <button
+              onClick={handleLogout}
+              className="btn text-lg ml-3 bg-[#da945a] text-white"
+            >
               Logout
             </button>
           ) : (
-            <Link to="/login" className="btn text-lg ml-3">
+            <Link
+              to="/login"
+              className="btn text-lg ml-3 bg-[#da945a] text-white"
+            >
               Login
             </Link>
           )}

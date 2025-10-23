@@ -28,12 +28,15 @@ const MyProfile = () => {
   };
 
   return (
-    <div>
+    <div className="bg-[#fdfaf8] py-10">
       {update ? (
         <div>
           <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto my-30 p-5">
-            <h1 className="text-5xl font-bold text-center">
-              Update <span className="text-2xl">your profile info!</span>
+            <h1 className="text-[#4e312d]  text-5xl font-bold text-center">
+              Update{" "}
+              <span className="text-[#aa9997] text-2xl">
+                your profile info!
+              </span>
             </h1>
 
             <div className="card-body">
@@ -55,20 +58,31 @@ const MyProfile = () => {
                     placeholder="Enter your photoURL"
                     required
                   />
-                  <button className="btn btn-neutral mt-4">Update</button>
+                  <button className="btn mt-4 bg-[#4e312d]  text-white">
+                    Update
+                  </button>
                 </fieldset>
               </form>
             </div>
           </div>
         </div>
       ) : (
-        <div className="card my-10 p-10 shadow-2xl w-fit mx-auto">
-          <img className="w-80 h-80 rounded" src={user.photoURL} alt="" />
-          <h1 className="text-4xl font-bold mt-5">{user.displayName}</h1>
-          <p className="text-xl font-medium my-3">{user.email}</p>
-          <button onClick={() => setUpdate(true)} className="btn mt-3">
-            Update Profile
-          </button>
+        <div>
+          <div className="card py-10 p-10 shadow-2xl w-fit mx-auto">
+            <img className="w-80 h-80 rounded" src={user.photoURL} alt="" />
+            <h1 className="text-[#4e312d] text-4xl font-bold mt-5">
+              {user.displayName}
+            </h1>
+            <p className="text-[#aa9997] text-xl font-medium my-3">
+              {user.email}
+            </p>
+            <button
+              onClick={() => setUpdate(true)}
+              className="btn mt-3 bg-[#4e312d] text-white"
+            >
+              Update Profile
+            </button>
+          </div>
         </div>
       )}
       <Toaster></Toaster>

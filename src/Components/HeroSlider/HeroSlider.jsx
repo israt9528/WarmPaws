@@ -43,10 +43,10 @@ export default function HeroSlider() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut" }}
             >
-              <h1 className="text-5xl md:text-6xl font-bold mb-4">
+              <h1 className="text-[#ff580f] text-5xl md:text-6xl font-bold mb-4">
                 Cozy Moments
               </h1>
-              <p className="text-lg md:text-xl mb-6">
+              <p className="text-[#ff844c] text-lg md:text-xl mb-6">
                 Keep your pets warm and happy this winter.
               </p>
             </motion.div>
