@@ -2,6 +2,7 @@ import React from "react";
 import twodogsImg from "../../assets/twodogs.webp";
 import dogsinsnow from "../../assets/dogsinsnow.jpeg";
 import dogcatImg from "../../assets/dogcat.avif";
+import "animate.css";
 
 const WinterCareTips = () => {
   return (
@@ -21,7 +22,7 @@ const WinterCareTips = () => {
       {/* Grid layout */}
       <div className="grid grid-cols-1 lg:grid-cols-7 gap-10 mt-14">
         {/* Left section (text content) */}
-        <div className="grid grid-cols-1 lg:col-span-4 space-y-8">
+        <div className="grid grid-cols-1 lg:col-span-4 space-y-8 animate__animated animate__fadeInLeft animate__delay-1s">
           <div>
             <h2 className="text-lg md:text-xl font-bold">
               1. Keep Them Warm Indoors
@@ -94,7 +95,7 @@ const WinterCareTips = () => {
         </div>
 
         {/* Right section (images) */}
-        <div className="lg:col-span-3 flex flex-col gap-6 items-center relative">
+        <div className="lg:col-span-3 flex flex-col gap-6 items-center relative animate__animated animate__fadeInRight animate__delay-1s">
           <img
             className="w-full md:w-11/12 rounded-xl hover:translate-x-3 transition duration-300"
             src={twodogsImg}

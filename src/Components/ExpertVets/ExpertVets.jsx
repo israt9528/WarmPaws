@@ -2,8 +2,20 @@ import React from "react";
 import vet1 from "../../assets/vet1.jpg";
 import vet2 from "../../assets/vet2.jpg";
 import vet3 from "../../assets/vet3.jpg";
+import "animate.css";
+import AOS from "aos";
+import "aos/dist/aos.css";
+import { useEffect } from "react";
 
 const ExpertVets = () => {
+  useEffect(() => {
+    AOS.init({
+      duration: 1000, // animation duration
+      once: true, // run once only
+      easing: "ease-in-out",
+    });
+  }, []);
+
   return (
     <div className="w-11/12 md:w-10/12 mx-auto pb-20">
       {/* Title & Description */}
@@ -21,7 +33,10 @@ const ExpertVets = () => {
       {/* Cards Layout */}
       <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
         {/* Card 1 */}
-        <div className="card shadow-2xl p-5 hover:scale-95 transition duration-300">
+        <div
+          data-aos="fade-down"
+          className="card shadow-2xl p-5 hover:scale-95 transition duration-300"
+        >
           <img
             className="w-full h-[250px] md:h-[300px] lg:h-[350px] object-cover rounded"
             src={vet1}
@@ -48,7 +63,10 @@ const ExpertVets = () => {
         </div>
 
         {/* Card 2 */}
-        <div className="card shadow-2xl p-5 hover:scale-95 transition duration-300">
+        <div
+          data-aos="fade-up"
+          className="card shadow-2xl p-5 hover:scale-95 transition duration-300 "
+        >
           <img
             className="w-full h-[250px] md:h-[300px] lg:h-[350px] object-cover rounded"
             src={vet2}
@@ -75,7 +93,10 @@ const ExpertVets = () => {
         </div>
 
         {/* Card 3 */}
-        <div className="card shadow-2xl p-5 hover:scale-95 transition duration-300">
+        <div
+          data-aos="fade-down"
+          className="card shadow-2xl p-5 hover:scale-95 transition duration-300"
+        >
           <img
             className="w-full h-[250px] md:h-[300px] lg:h-[350px] object-cover rounded"
             src={vet3}
