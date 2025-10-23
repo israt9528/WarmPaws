@@ -6,12 +6,12 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyDbSBoX6bjPLZGGXjIYHZEQ01qVijPQ1WY",
-  authDomain: "warmpaws-pet-care-in-win-94c91.firebaseapp.com",
-  projectId: "warmpaws-pet-care-in-win-94c91",
-  storageBucket: "warmpaws-pet-care-in-win-94c91.firebasestorage.app",
-  messagingSenderId: "271434624421",
-  appId: "1:271434624421:web:4b1f3943eebcdd9c594c4c",
+  apiKey: import.meta.env.VITE_apiKey,
+  authDomain: import.meta.env.VITE_authDomain,
+  projectId: import.meta.env.VITE_projectId,
+  storageBucket: import.meta.env.VITE_storageBucket,
+  messagingSenderId: import.meta.env.VITE_messagingSenderId,
+  appId: import.meta.env.VITE_appId,
 };
 
 // Initialize Firebase

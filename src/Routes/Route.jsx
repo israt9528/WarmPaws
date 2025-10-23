@@ -10,6 +10,7 @@ import MyProfile from "../Pages/MyProfile";
 import ForgetPassword from "../Pages/ForgetPassword";
 import Services from "../Pages/Services";
 import ErrorPage from "../Pages/ErrorPage";
+import Loading from "../Components/Loading/Loading";
 
 export const router = createBrowserRouter([
   {
@@ -20,6 +21,7 @@ export const router = createBrowserRouter([
         index: true,
         Component: Home,
         loader: () => fetch("/petCareService.json"),
+        hydrateFallbackElement: <Loading></Loading>,
       },
       {
         path: "login",
@@ -37,6 +39,7 @@ export const router = createBrowserRouter([
           </PrivateRoute>
         ),
         loader: () => fetch("/petCareService.json"),
+        hydrateFallbackElement: <Loading></Loading>,
       },
       {
         path: "myProfile",
@@ -50,6 +53,7 @@ export const router = createBrowserRouter([
         path: "services",
         Component: Services,
         loader: () => fetch("/petCareService.json"),
+        hydrateFallbackElement: <Loading></Loading>,
       },
       {
         path: "/*",

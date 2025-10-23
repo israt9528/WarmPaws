@@ -1,17 +1,18 @@
 import React from "react";
 import Navbar from "../Components/Navbar/Navbar";
-import { Outlet } from "react-router";
+import { Outlet, useNavigation } from "react-router";
 import Footer from "../Components/Footer/Footer";
+import Loading from "../Components/Loading/Loading";
 
 const HomeLayout = () => {
+  const { state } = useNavigation();
+
   return (
     <div>
       <header>
         <Navbar></Navbar>
       </header>
-      <main>
-        <Outlet></Outlet>
-      </main>
+      <main>{state == "loading" ? <Loading /> : <Outlet></Outlet>}</main>
       <footer>
         <Footer></Footer>
       </footer>

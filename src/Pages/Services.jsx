@@ -1,4 +1,4 @@
-import React from "react";
+import React, { Suspense } from "react";
 import { useLoaderData } from "react-router";
 import ServiceCard from "../Components/ServiceCard/ServiceCard";
 
