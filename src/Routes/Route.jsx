@@ -8,6 +8,8 @@ import PrivateRoute from "./PrivateRoute";
 import ServiceDetails from "../Components/ServiceDetails/ServiceDetails";
 import MyProfile from "../Pages/MyProfile";
 import ForgetPassword from "../Pages/ForgetPassword";
+import Services from "../Pages/Services";
+import ErrorPage from "../Pages/ErrorPage";
 
 export const router = createBrowserRouter([
   {
@@ -46,6 +48,12 @@ export const router = createBrowserRouter([
       },
       {
         path: "services",
+        Component: Services,
+        loader: () => fetch("/petCareService.json"),
+      },
+      {
+        path: "/*",
+        Component: ErrorPage,
       },
     ],
   },
