@@ -52,6 +52,7 @@ const Signup = () => {
     createUser(email, password)
       .then((res) => {
         const user = res.user;
+
         updateUser({ displayName: name, photoURL: photoURL })
           .then(() => {
             setUser({ ...user, displayName: name, photoURL: photoURL });
@@ -100,6 +101,7 @@ const Signup = () => {
                 name="photoURL"
                 className="input"
                 placeholder="Enter your photoURL"
+                required
               />
               <label className="label">Email</label>
               <input

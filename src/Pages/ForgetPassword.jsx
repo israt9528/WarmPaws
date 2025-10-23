@@ -31,7 +31,7 @@ const ForgetPassword = () => {
     <div>
       <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto my-30 p-5">
         <h1 className="text-5xl font-bold text-center">
-          Login <span className="text-2xl">to your account!</span>
+          Reset <span className="text-2xl">your password!</span>
         </h1>
 
         <div className="card-body">
