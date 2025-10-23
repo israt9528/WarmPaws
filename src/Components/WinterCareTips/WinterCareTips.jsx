@@ -6,9 +6,12 @@ const WinterCareTips = () => {
       <h1 className="text-5xl font-semibold text-center">
         Winter Care Tips for Pets
       </h1>
-      <p className="text-lg font-medium text-center mt-4">
-        Our platform provide valuable tips- for your pet health and wellness in
-        winter.
+      <p className="font-medium text-center mt-4 w-[80%] mx-auto">
+        Keep your furry friends warm, safe, and healthy this winter with our
+        essential pet care tips. From cozy clothing and proper nutrition to
+        protecting their paws and skin from the cold, discover simple ways to
+        ensure your pets stay comfortable and happy throughout the chilly
+        season.
       </p>
       <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-10">
         <div>
