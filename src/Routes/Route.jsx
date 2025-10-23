@@ -7,6 +7,7 @@ import Signup from "../Pages/Signup";
 import PrivateRoute from "./PrivateRoute";
 import ServiceDetails from "../Components/ServiceDetails/ServiceDetails";
 import MyProfile from "../Pages/MyProfile";
+import ForgetPassword from "../Pages/ForgetPassword";
 
 export const router = createBrowserRouter([
   {
@@ -38,6 +39,10 @@ export const router = createBrowserRouter([
       {
         path: "myProfile",
         Component: MyProfile,
+      },
+      {
+        path: "forgetPassword",
+        Component: ForgetPassword,
       },
     ],
   },

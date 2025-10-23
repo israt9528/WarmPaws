@@ -1,11 +1,14 @@
 import React, { use, useState } from "react";
 import { NavLink, useNavigate } from "react-router";
 import { AuthContext } from "../Context/AuthContext";
+import { FaRegEye, FaRegEyeSlash } from "react-icons/fa";
 
 const Signup = () => {
   const { createUser, setUser, updateUser, loginWithGoogle } = use(AuthContext);
 
   const [error, setError] = useState("");
+
+  const [show, setShow] = useState(false);
 
   const navigate = useNavigate();
 
@@ -68,6 +71,11 @@ const Signup = () => {
       });
   };
 
+  const handlePasswordToggle = (e) => {
+    e.preventDefault();
+    setShow(!show);
+  };
+
   return (
     <div>
       <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto my-30 p-5">
@@ -101,14 +109,23 @@ const Signup = () => {
                 placeholder="Enter your email"
                 required
               />
-              <label className="label">Password</label>
-              <input
-                type="password"
-                name="password"
-                className="input"
-                placeholder="Type password"
-                required
-              />
+              <div className="relative">
+                <label className="label">Password</label>
+                <input
+                  type={show ? "text" : "password"}
+                  name="password"
+                  className="input"
+                  placeholder="Type password"
+                  required
+                />
+
+                <button
+                  onClick={handlePasswordToggle}
+                  className=" absolute right-2.5 top-7.5 z-10"
+                >
+                  {show ? <FaRegEyeSlash size={16} /> : <FaRegEye size={16} />}
+                </button>
+              </div>
 
               <button className="btn btn-neutral mt-4">SignUp</button>
               <button

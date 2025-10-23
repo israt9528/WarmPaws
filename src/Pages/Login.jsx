@@ -1,13 +1,16 @@
 import React, { use, useState } from "react";
-import { NavLink, useLocation, useNavigate } from "react-router";
+import { Link, NavLink, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../Context/AuthContext";
+import { FaRegEye, FaRegEyeSlash } from "react-icons/fa";
 
 const Login = () => {
   const { userLogin, loginWithGoogle, setUser } = use(AuthContext);
   const [error, setError] = useState("");
+  const [show, setShow] = useState(false);
+
   const navigate = useNavigate();
   const location = useLocation();
-  console.log(location);
+  const [email, setEmail] = useState("");
 
   const handleLoginWithGoogle = () => {
     setError("");
@@ -47,6 +50,11 @@ const Login = () => {
       });
   };
 
+  const handlePasswordToggle = (e) => {
+    e.preventDefault();
+    setShow(!show);
+  };
+
   return (
     <div>
       <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto my-30 p-5">
@@ -61,18 +69,34 @@ const Login = () => {
               <input
                 type="email"
                 name="email"
+                onChange={(e) => setEmail(e.target.value)}
                 className="input"
                 placeholder="Enter your email"
               />
-              <label className="label">Password</label>
-              <input
-                type="password"
-                name="password"
-                className="input"
-                placeholder="Enter your password"
-              />
+              <div className="relative">
+                <label className="label">Password</label>
+                <input
+                  type={show ? "text" : "password"}
+                  name="password"
+                  className="input"
+                  placeholder="Type password"
+                />
+
+                <button
+                  onClick={handlePasswordToggle}
+                  className=" absolute right-2.5 top-7.5 z-10"
+                >
+                  {show ? <FaRegEyeSlash size={16} /> : <FaRegEye size={16} />}
+                </button>
+              </div>
               <div>
-                <a className="link link-hover">Forgot password?</a>
+                <Link
+                  to="/forgetPassword"
+                  state={{ email }}
+                  className="link link-hover"
+                >
+                  Forgot password?
+                </Link>
               </div>
               <button className="btn btn-neutral mt-4">Login</button>
               <button
