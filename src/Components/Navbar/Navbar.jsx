@@ -77,7 +77,7 @@ const Navbar = () => {
           <ul className="menu menu-horizontal px-1">{links}</ul>
         </div>
         <div className="navbar-end">
-          {user ? (
+          {/* {user ? (
             <img
               className="w-10 h-10 rounded-full"
               src={user.photoURL}
@@ -85,7 +85,24 @@ const Navbar = () => {
             />
           ) : (
             <FaUserCircle size={32} />
+          )} */}
+
+          {user ? (
+            <div className="relative group">
+              <img
+                className="w-10 h-10 rounded-full cursor-pointer"
+                src={user.photoURL}
+                alt={user.displayName || "User avatar"}
+              />
+              {/* Tooltip */}
+              <span className="absolute left-1/2 -translate-x-1/2 top-12 px-3 py-1 text-sm text-white bg-gray-800 rounded-md opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap z-10">
+                {user.displayName}
+              </span>
+            </div>
+          ) : (
+            <FaUserCircle size={32} />
           )}
+
           {user ? (
             <button onClick={handleLogout} className="btn text-lg ml-3">
               Logout

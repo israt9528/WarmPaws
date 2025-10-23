@@ -5,8 +5,8 @@ import { FaFacebook, FaInstagram, FaPhoneAlt, FaTwitter } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <div className="p-16 max-lg:p-5 bg-[#03032a] text-white">
-      <div className="w-11/12 mx-auto flex max-md:flex-col max-md:gap-8">
+    <div className="p-16 pb-0 max-lg:p-5 bg-[#03032a] text-white">
+      <div className="w-11/12 mx-auto flex max-md:flex-col max-md:gap-8 mb-10">
         <div>
           <a className=" text-2xl font-medium mr-20">
             <img className="w-20 h-20 mb-3 rounded-full" src={logo} alt="" />
@@ -57,6 +57,9 @@ const Footer = () => {
             </div>
           </div>
         </div>
+      </div>
+      <div className="flex justify-center py-5 border-t border-t-gray-600 text-[#a6abafa3]">
+        <p>© 2025 WarmPaws. All rights reserved.</p>
       </div>
     </div>
   );

@@ -44,6 +44,9 @@ export const router = createBrowserRouter([
         path: "forgetPassword",
         Component: ForgetPassword,
       },
+      {
+        path: "services",
+      },
     ],
   },
 ]);
