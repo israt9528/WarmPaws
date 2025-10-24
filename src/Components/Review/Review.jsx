@@ -46,7 +46,7 @@ const Review = () => {
         {reviews.map((r, i) => (
           <div
             key={i}
-            className="card bg-base-100 border border-[#e0dad9] shadow-sm hover:shadow-lg transition-all duration-300 p-5 text-left rounded-xl"
+            className="card bg-[#d6cecd] border border-[#e0dad9] shadow-sm hover:shadow-lg transition-all duration-300 p-5 text-left rounded-xl"
           >
             <div className="flex items-center gap-3 mb-3">
               <img

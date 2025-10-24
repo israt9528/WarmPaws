@@ -78,16 +78,6 @@ const Navbar = () => {
           <ul className="menu menu-horizontal px-1">{links}</ul>
         </div>
         <div className="navbar-end">
-          {/* {user ? (
-            <img
-              className="w-10 h-10 rounded-full"
-              src={user.photoURL}
-              alt=""
-            />
-          ) : (
-            <FaUserCircle size={32} />
-          )} */}
-
           {user ? (
             <div className="relative group">
               <img

@@ -2,10 +2,15 @@ import React, { use, useState } from "react";
 import { AuthContext } from "../Context/AuthContext";
 import toast, { Toaster } from "react-hot-toast";
 import { Navigate } from "react-router";
+import Loading from "../Components/Loading/Loading";
 
 const MyProfile = () => {
-  const { user, setUser, updateUser } = use(AuthContext);
+  const { user, setUser, updateUser, loading } = use(AuthContext);
   const [update, setUpdate] = useState(false);
+
+  if (loading) {
+    return <Loading></Loading>;
+  }
 
   if (!user) {
     return <Navigate to="/login"></Navigate>;
@@ -68,7 +73,7 @@ const MyProfile = () => {
         </div>
       ) : (
         <div>
-          <div className="card py-10 p-10 shadow-2xl w-fit mx-auto">
+          <div className="bg-[#fee0d3] card py-10 p-10 shadow-2xl w-fit mx-auto">
             <img className="w-80 h-80 rounded" src={user.photoURL} alt="" />
             <h1 className="text-[#4e312d] text-4xl font-bold mt-5">
               {user.displayName}

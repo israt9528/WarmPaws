@@ -35,7 +35,7 @@ const ExpertVets = () => {
         {/* Card 1 */}
         <div
           data-aos="fade-down"
-          className="card shadow-2xl p-5 hover:scale-95 transition duration-300"
+          className="card shadow-2xl p-5 hover:scale-95 transition duration-300 bg-[#f5e2da]"
         >
           <img
             className="w-full h-[250px] md:h-[300px] lg:h-[350px] object-cover rounded"
@@ -66,7 +66,7 @@ const ExpertVets = () => {
         {/* Card 2 */}
         <div
           data-aos="fade-up"
-          className="card shadow-2xl p-5 hover:scale-95 transition duration-300 "
+          className="card shadow-2xl p-5 hover:scale-95 transition duration-300 bg-[#f5e2da]"
         >
           <img
             className="w-full h-[250px] md:h-[300px] lg:h-[350px] object-cover rounded"
@@ -96,7 +96,7 @@ const ExpertVets = () => {
         {/* Card 3 */}
         <div
           data-aos="fade-down"
-          className="card shadow-2xl p-5 hover:scale-95 transition duration-300"
+          className="card shadow-2xl p-5 hover:scale-95 transition duration-300 bg-[#f5e2da]"
         >
           <img
             className="w-full h-[250px] md:h-[300px] lg:h-[350px] object-cover rounded"
