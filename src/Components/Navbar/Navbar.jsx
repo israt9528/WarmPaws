@@ -85,7 +85,6 @@ const Navbar = () => {
                 src={user.photoURL}
                 alt={user.displayName || "User avatar"}
               />
-              {/* Tooltip */}
               <span className="absolute left-1/2 -translate-x-1/2 top-12 px-3 py-1 text-sm text-white bg-gray-800 rounded-md opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap z-10">
                 {user.displayName}
               </span>
@@ -111,6 +110,7 @@ const Navbar = () => {
           )}
         </div>
       </div>
+
       <Toaster></Toaster>
     </div>
   );
