@@ -3,10 +3,21 @@ import twodogsImg from "../../assets/twodogs.webp";
 import dogsinsnow from "../../assets/dogsinsnow.jpeg";
 import dogcatImg from "../../assets/dogcat.avif";
 import "animate.css";
+import AOS from "aos";
+import "aos/dist/aos.css";
+import { useEffect } from "react";
 
 const WinterCareTips = () => {
+  useEffect(() => {
+    AOS.init({
+      duration: 1000,
+      once: true,
+      easing: "ease-in-out",
+    });
+  }, []);
+
   return (
-    <div className="w-11/12 md:w-10/12 mx-auto pb-20">
+    <div className="w-11/12 md:w-10/12 mx-auto pb-20 mt-20">
       <h1 className="text-[#4e312d] text-3xl md:text-4xl lg:text-5xl font-semibold text-center">
         Winter Care Tips for Pets
       </h1>
@@ -22,7 +33,10 @@ const WinterCareTips = () => {
       {/* Grid layout */}
       <div className="grid grid-cols-1 lg:grid-cols-7 gap-10 mt-14">
         {/* Left section (text content) */}
-        <div className="grid grid-cols-1 lg:col-span-4 space-y-8 animate__animated animate__fadeInLeft animate__delay-1s">
+        <div
+          data-aos="fade-right"
+          className="grid grid-cols-1 lg:col-span-4 space-y-8"
+        >
           <div>
             <h2 className="text-[#d72f05e3] text-lg md:text-xl font-bold">
               1. Keep Them Warm Indoors
@@ -95,7 +109,10 @@ const WinterCareTips = () => {
         </div>
 
         {/* Right section (images) */}
-        <div className="lg:col-span-3 flex flex-col gap-6 items-center relative animate__animated animate__fadeInRight animate__delay-1s">
+        <div
+          data-aos="fade-left"
+          className="lg:col-span-3 flex flex-col gap-6 items-center relative"
+        >
           <img
             className="w-full md:w-11/12 rounded-xl hover:translate-x-3 transition duration-300"
             src={twodogsImg}

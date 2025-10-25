@@ -22,7 +22,7 @@ const Navbar = () => {
 
   const links = (
     <>
-      <div className="font-semibold text-base flex gap-8 text-[#aea6a6]">
+      <div className="font-semibold text-base lg:flex gap-8 text-[#aea6a6]">
         <NavLink to="/">
           <li>Home</li>
         </NavLink>
@@ -38,7 +38,7 @@ const Navbar = () => {
 
   return (
     <div>
-      <div className="navbar bg-[#faeee3] shadow-sm lg:px-10">
+      <div className="navbar bg-[#faeee3] shadow-sm lg:px-10 overflow-visible">
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -59,13 +59,13 @@ const Navbar = () => {
               </svg>
             </div>
             <ul
-              tabIndex="-1"
-              className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+              tabIndex={-1}
+              className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1000 mt-3 w-52 p-2 shadow"
             >
               {links}
             </ul>
           </div>
-          <a className="max-md:btn flex font-bold border-0 bg-none p-0 text-xl max-md:text-lg text-[#db5502]">
+          <a className="max-md:btn max-md:bg-[#faeee3] flex font-bold border-0 bg-none p-0 text-xl max-md:text-lg text-[#db5502]">
             <img
               className="w-14 h-14 mr-2 max-md:w-12 max-md:h-12 rounded-full"
               src={logo}

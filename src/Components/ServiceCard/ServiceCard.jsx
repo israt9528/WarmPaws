@@ -7,7 +7,7 @@ const ServiceCard = ({ service }) => {
   const { image, serviceName, rating, price, serviceId } = service;
 
   return (
-    <div className="card p-5 shadow hover:scale-105 transition duration-200 bg-[#f5d8c2]">
+    <div className="card p-5 shadow hover:scale-105 transition duration-200 bg-[#fae4dc]">
       <img className="w-100% h-[350px] rounded" src={image} alt="" />
       <h1 className="text-xl font-bold my-3 text-[#d72f05e3]">{serviceName}</h1>
       <div className="flex justify-between">
