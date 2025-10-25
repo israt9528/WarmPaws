@@ -12,6 +12,7 @@ const Navbar = () => {
     userLogout()
       .then(() => {
         // console.log("You logged out successfully");
+        toast.success(`${user.email} logged out successfully!`);
       })
       .catch((error) => {
         const errorCode = error.code;

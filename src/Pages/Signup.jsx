@@ -2,6 +2,7 @@ import React, { use, useState } from "react";
 import { NavLink, useNavigate } from "react-router";
 import { AuthContext } from "../Context/AuthContext";
 import { FaRegEye, FaRegEyeSlash } from "react-icons/fa";
+import toast, { Toaster } from "react-hot-toast";
 
 const Signup = () => {
   const { createUser, setUser, updateUser, loginWithGoogle } = use(AuthContext);
@@ -54,6 +55,10 @@ const Signup = () => {
         updateUser({ displayName: name, photoURL: photoURL })
           .then(() => {
             setUser({ ...user, displayName: name, photoURL: photoURL });
+            toast.success(
+              "🎉 You’re in! Thanks for joining the WarmPaws family!"
+            );
+
             navigate("/");
           })
           .catch((error) => {
@@ -177,6 +182,7 @@ const Signup = () => {
           </p>
         </div>
       </div>
+      <Toaster></Toaster>
     </div>
   );
 };
