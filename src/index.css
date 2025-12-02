@@ -1,5 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+/* @import "tailwindcss/preflight" */
+/* @tailwind utilities; */
 
 
 @import "tailwindcss";
@@ -15,6 +17,16 @@
 a.active {
   text-decoration: underline;
   color: #4e312d;
+}
+
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.spin-slow {
+  animation: spin-slow 6s linear infinite;
 }
 
 

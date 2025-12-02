@@ -30,16 +30,21 @@ const Navbar = () => {
         <NavLink to="/services">
           <li>Services</li>
         </NavLink>
-        <NavLink to="/myProfile">
-          <li>My Profile</li>
+        <NavLink to="/about-us">
+          <li>About Us</li>
         </NavLink>
+        {user && (
+          <NavLink to="/myProfile">
+            <li>My Profile</li>
+          </NavLink>
+        )}
       </div>
     </>
   );
 
   return (
-    <div>
-      <div className="navbar bg-[#faeee3] shadow-sm lg:px-10 overflow-visible">
+    <div className="">
+      <div className="navbar bg-[#faeee3] shadow-sm lg:px-30 overflow-visible fixed top-0 w-full z-50 ">
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -66,14 +71,17 @@ const Navbar = () => {
               {links}
             </ul>
           </div>
-          <a className="max-md:btn max-md:bg-[#faeee3] flex font-bold border-0 bg-none p-0 text-xl max-md:text-lg text-[#db5502]">
+          <Link
+            to="/"
+            className=" max-md:bg-[#faeee3] flex items-center font-bold border-0 bg-none p-0 text-2xl max-md:text-lg text-[#db5502]"
+          >
             <img
-              className="w-14 h-14 mr-2 max-md:w-12 max-md:h-12 rounded-full"
+              className="w-12 h-12 mr-2 max-md:w-12 max-md:h-12 rounded-full"
               src={logo}
               alt=""
             />
-            WarmPaws - <br /> Pet Care in Winter
-          </a>
+            WarmPaws
+          </Link>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">{links}</ul>
