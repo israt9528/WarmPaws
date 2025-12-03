@@ -12,7 +12,9 @@ const HomeLayout = () => {
       <header>
         <Navbar></Navbar>
       </header>
-      <main>{state == "loading" ? <Loading /> : <Outlet></Outlet>}</main>
+      <main className="lg:w-7xl mx-auto">
+        {state == "loading" ? <Loading /> : <Outlet></Outlet>}
+      </main>
       <footer>
         <Footer></Footer>
       </footer>

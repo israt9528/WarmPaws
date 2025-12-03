@@ -1,7 +1,7 @@
 import React from "react";
-import twodogsImg from "../../assets/twodogs.webp";
-import dogsinsnow from "../../assets/dogsinsnow.jpeg";
-import dogcatImg from "../../assets/dogcat.avif";
+import twodogsImg from "../assets/twodogs.webp";
+import dogsinsnow from "../assets/dogsinsnow.jpeg";
+import dogcatImg from "../assets/dogcat.avif";
 import "animate.css";
 import AOS from "aos";
 import "aos/dist/aos.css";
@@ -17,8 +17,8 @@ const WinterCareTips = () => {
   }, []);
 
   return (
-    <div className="w-11/12 md:w-10/12 mx-auto pb-20 mt-20">
-      <h1 className="text-[#4e312d] text-3xl md:text-4xl lg:text-5xl font-semibold text-center">
+    <div className="w-11/12 md:w-7xl mx-auto py-25">
+      <h1 className="text-[#db5502] text-3xl md:text-4xl lg:text-5xl font-semibold text-center">
         Winter Care Tips for Pets
       </h1>
 

@@ -11,6 +11,8 @@ import Services from "../Pages/Services";
 import ErrorPage from "../Pages/ErrorPage";
 import Loading from "../Components/Loading/Loading";
 import AboutUs from "../Pages/AboutUs";
+import Contact from "../Pages/Contact";
+import WinterCareTips from "../Pages/WinterCareTips";
 
 export const router = createBrowserRouter([
   {
@@ -33,11 +35,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "serviceDetails/:id",
-        element: (
-          <PrivateRoute>
-            <ServiceDetails></ServiceDetails>
-          </PrivateRoute>
-        ),
+        element: <ServiceDetails></ServiceDetails>,
         loader: () => fetch("/petCareService.json"),
         hydrateFallbackElement: <Loading></Loading>,
       },
@@ -46,8 +44,24 @@ export const router = createBrowserRouter([
         Component: AboutUs,
       },
       {
+        path: "contact",
+        Component: Contact,
+      },
+      {
+        path: "tips",
+        element: (
+          <PrivateRoute>
+            <WinterCareTips></WinterCareTips>
+          </PrivateRoute>
+        ),
+      },
+      {
         path: "myProfile",
-        Component: MyProfile,
+        element: (
+          <PrivateRoute>
+            <MyProfile></MyProfile>
+          </PrivateRoute>
+        ),
       },
       {
         path: "forgetPassword",

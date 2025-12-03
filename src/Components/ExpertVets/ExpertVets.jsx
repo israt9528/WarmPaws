@@ -14,14 +14,15 @@ const ExpertVets = () => {
       once: true,
       easing: "ease-in-out",
     });
+    AOS.refresh();
   }, []);
 
   return (
-    <div className="bg-[#f0d7ca] w-full pt-20">
-      <div className="w-11/12 md:w-10/12 mx-auto pb-20">
+    <div className="bg-[#faeee3] lg:w-7xl mx-auto py-16 my-20 rounded-3xl">
+      <div className="w-11/12  mx-auto ">
         {/* Title & Description */}
         <h1 className="text-[#4e312d] text-3xl md:text-4xl lg:text-5xl font-semibold text-center">
-          Meet Our Expert Vets
+          Meet Our <span className="text-[#f2701f]">Expert</span> Vets
         </h1>
         <p className="text-[#aa9997] font-medium text-center mt-4 text-sm md:text-base lg:text-lg w-full md:w-[80%] mx-auto">
           Our team of compassionate and highly skilled veterinarians is
@@ -36,7 +37,7 @@ const ExpertVets = () => {
           {/* Card 1 */}
           <div
             data-aos="fade-down"
-            className="card shadow-2xl p-5 hover:scale-95 transition duration-300 bg-[#f5e2da]"
+            className="card shadow hover:shadow-lg shadow-orange-200 p-5 transition duration-300 bg-white"
           >
             <img
               className="w-full h-[250px] md:h-[300px] lg:h-[350px] object-cover rounded"
@@ -67,7 +68,7 @@ const ExpertVets = () => {
           {/* Card 2 */}
           <div
             data-aos="fade-up"
-            className="card shadow-2xl p-5 hover:scale-95 transition duration-300 bg-[#f5e2da]"
+            className="card shadow hover:shadow-lg shadow-orange-200 p-5 transition duration-300 bg-white"
           >
             <img
               className="w-full h-[250px] md:h-[300px] lg:h-[350px] object-cover rounded"
@@ -97,7 +98,7 @@ const ExpertVets = () => {
           {/* Card 3 */}
           <div
             data-aos="fade-down"
-            className="card shadow-2xl p-5 hover:scale-95 transition duration-300 bg-[#f5e2da]"
+            className="card shadow hover:shadow-lg shadow-orange-200 p-5 transition duration-300 bg-white"
           >
             <img
               className="w-full h-[250px] md:h-[300px] lg:h-[350px] object-cover rounded"
@@ -121,8 +122,7 @@ const ExpertVets = () => {
             </p>
             <p className="text-[#937a77] text-sm md:text-base">
               <span className="font-bold text-[#3e1f01]">Services: </span> Pet
-              Animal Disease Diagnosis & Treatment, Pet Animal Vaccination, Dog
-              & Cat Vaccine, Pet Animal Deworming
+              Animal Disease Diagnosis & Treatment, Pet Animal Vaccination.
             </p>
           </div>
         </div>

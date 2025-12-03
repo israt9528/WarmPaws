@@ -58,8 +58,8 @@ const Login = () => {
   };
 
   return (
-    <div className="bg-[#fdfaf8] py-30">
-      <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto p-5">
+    <div className=" py-30">
+      <div className="card bg-[#fdfaf8] w-full max-w-sm shrink-0 shadow-2xl mx-auto p-5">
         <h1 className="text-[#4e312d] text-5xl font-bold text-center">
           Login{" "}
           <span className="text-2xl text-[#aa9997]">to your account!</span>
@@ -68,7 +68,7 @@ const Login = () => {
         <div className="card-body">
           <form onSubmit={handleLogin}>
             <fieldset className="fieldset">
-              <label className="label">Email</label>
+              <label className="label text-black">Email</label>
               <input
                 type="email"
                 name="email"
@@ -77,7 +77,7 @@ const Login = () => {
                 placeholder="Enter your email"
               />
               <div className="relative">
-                <label className="label">Password</label>
+                <label className="label text-black">Password</label>
                 <input
                   type={show ? "text" : "password"}
                   name="password"

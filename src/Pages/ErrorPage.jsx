@@ -10,7 +10,7 @@ const ErrorPage = () => {
   };
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-[#f9fafb] text-center px-6">
+    <div className="flex flex-col items-center justify-center min-h-screen text-center px-6 my-20">
       {/* Error Illustration */}
       <div className="max-w-md w-full">
         <img
@@ -21,8 +21,8 @@ const ErrorPage = () => {
       </div>
 
       {/* Error Text */}
-      <h1 className="text-6xl font-extrabold text-[#03032a] mt-8">404</h1>
-      <h2 className="text-2xl font-semibold text-gray-800 mt-4">
+      <h1 className="text-6xl font-extrabold text-[#4e312d] mt-8">404</h1>
+      <h2 className="text-2xl font-semibold text-[#aa9997] mt-4">
         Oops! Page Not Found 😿
       </h2>
       <p className="text-gray-600 mt-2 max-w-md">
@@ -33,7 +33,7 @@ const ErrorPage = () => {
       {/* Go Home Button */}
       <button
         onClick={handleGoHome}
-        className="mt-8 flex items-center gap-2 bg-[#03032a] hover:bg-[#242470] text-white font-semibold px-6 py-3 rounded-lg transition-all duration-300"
+        className="mt-8 flex items-center gap-2 bg-[#4e312d] text-white font-semibold px-6 py-3 rounded-lg transition-all duration-300"
       >
         <FaHome />
         Go to Homepage

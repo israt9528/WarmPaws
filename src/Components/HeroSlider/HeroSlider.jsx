@@ -24,19 +24,17 @@ export default function HeroSlider() {
       pagination={{ clickable: true }}
       autoplay={{ delay: 3000 }}
       loop
-      className="w-full h-screen"
+      className="w-full h-[70%] mt-18 rounded-4xl"
     >
       {slides.map((img, index) => (
         <SwiperSlide key={index}>
           <div className="relative w-full h-full">
-            {/* Background image */}
             <img
               src={img}
               alt={`slide-${index}`}
-              className="w-full h-full object-cover"
+              className="w-full h-[500px] object-cover"
             />
 
-            {/* Text overlay with fade animation */}
             <motion.div
               className="absolute inset-0 flex flex-col items-center justify-center text-center text-white bg-black/40 px-6"
               initial={{ opacity: 0, y: 20 }}

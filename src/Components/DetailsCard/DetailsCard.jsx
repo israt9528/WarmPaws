@@ -1,9 +1,12 @@
 import React from "react";
 import toast, { Toaster } from "react-hot-toast";
+import { FaArrowLeft } from "react-icons/fa";
+import { useNavigate } from "react-router";
 
 const DetailsCard = ({ service }) => {
+  const navigate = useNavigate();
+
   const {
-    serviceId,
     serviceName,
     providerName,
     providerEmail,
@@ -17,92 +20,105 @@ const DetailsCard = ({ service }) => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    toast.success("Service booked!");
+    toast.success("Your booking has been submitted!");
     e.target.reset();
   };
 
   return (
-    <div>
-      <div className="min-h-screen py-10 px-4 sm:px-6 lg:px-16 flex items-center justify-center">
-        <div className="bg-base-100 shadow-xl rounded-2xl overflow-hidden w-full max-w-6xl grid grid-cols-1 md:grid-cols-2">
-          {/* Image Section */}
-          <div className="w-full h-80 sm:h-96  md:h-[700px] lg:h-[600px] ">
-            <img
-              src={image}
-              alt={serviceName}
-              className="w-full h-full object-cover"
-            />
+    <div className="py-12 px-4 sm:px-8 lg:px-16">
+      {/* Back Button */}
+      <button
+        onClick={() => navigate("/services")}
+        className="mb-6 flex items-center gap-2 text-[#4e312d] font-bold hover:text-[#2a1a18] transition"
+      >
+        <FaArrowLeft></FaArrowLeft> Go Back
+      </button>
+
+      <div className="max-w-6xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-2 gap-8">
+        {/* Image */}
+        <div className="w-full h-72 sm:h-96 lg:h-full">
+          <img
+            src={image}
+            alt={serviceName}
+            className="w-full h-full object-cover rounded-xl lg:rounded-none"
+          />
+        </div>
+
+        {/* Content */}
+        <div className="p-6 sm:p-10 flex flex-col justify-center">
+          <h1 className="text-3xl sm:text-4xl font-bold text-[#d72f05e3] mb-4">
+            {serviceName}
+          </h1>
+
+          <p className="text-[#7a6968] leading-relaxed text-sm sm:text-base mb-6">
+            {description}
+          </p>
+
+          {/* Details Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm sm:text-base mb-8">
+            <p>
+              <span className="font-semibold text-[#3e1f01]">Category:</span>{" "}
+              {category}
+            </p>
+            <p>
+              <span className="font-semibold text-[#3e1f01]">Provider:</span>{" "}
+              {providerName}
+            </p>
+            <p>
+              <span className="font-semibold text-[#3e1f01]">Email:</span>{" "}
+              {providerEmail}
+            </p>
+            <p>
+              <span className="font-semibold text-[#3e1f01]">Price:</span> $
+              {price}
+            </p>
+            <p>
+              <span className="font-semibold text-[#3e1f01]">Rating:</span> ⭐{" "}
+              {rating}
+            </p>
+            <p>
+              <span className="font-semibold text-[#3e1f01]">
+                Slots Available:
+              </span>{" "}
+              {slotsAvailable}
+            </p>
           </div>
 
-          {/* Content Section */}
-          <div className="p-5 sm:p-8 flex flex-col justify-center">
-            <h2 className="text-3xl sm:text-4xl font-bold text-[#d72f05e3] mb-3">
-              {serviceName}
+          {/* Booking Form */}
+          <div className="bg-base-100 border border-[#e3dbd7] shadow-md rounded-xl p-6 w-full max-w-md">
+            <h2 className="text-xl sm:text-2xl font-semibold text-[#3e1f01] text-center mb-4">
+              Book This Service
             </h2>
 
-            <p className="text-[#786b69]  mb-5 text-sm sm:text-base leading-relaxed">
-              {description}
-            </p>
+            <form onSubmit={handleSubmit}>
+              <label className="block mb-2 font-medium text-[#3e1f01]">
+                Your Name
+              </label>
+              <input
+                type="text"
+                required
+                className="input input-bordered w-full mb-4"
+                placeholder="Enter your name"
+              />
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm sm:text-base text-[#937a77] ">
-              <p>
-                <span className="font-semibold  text-[#3e1f01]">Category:</span>{" "}
-                {category}
-              </p>
-              <p>
-                <span className="font-semibold  text-[#3e1f01]">Provider:</span>{" "}
-                {providerName}
-              </p>
-              <p>
-                <span className="font-semibold  text-[#3e1f01]">Email:</span>{" "}
-                {providerEmail}
-              </p>
-              <p>
-                <span className="font-semibold  text-[#3e1f01]">Price:</span> $
-                {price}
-              </p>
-              <p>
-                <span className="font-semibold  text-[#3e1f01]">Rating:</span>{" "}
-                ⭐ {rating}
-              </p>
-              <p>
-                <span className="font-semibold text-[#3e1f01]">
-                  Slots Available:
-                </span>{" "}
-                {slotsAvailable}
-              </p>
-            </div>
-            {/* Book Service Form */}
-            <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mt-5">
-              <div className="card-body">
-                <h2 className="text-2xl font-medium text-center text-[#3e1f01]">
-                  Book Service
-                </h2>
-                <form onSubmit={handleSubmit}>
-                  <fieldset className="fieldset">
-                    <label className="label">Name</label>
-                    <input
-                      type="text"
-                      className="input"
-                      placeholder="Enter your name"
-                    />
-                    <label className="label">Email</label>
-                    <input
-                      type="Email"
-                      className="input"
-                      placeholder="Enter your email"
-                    />
+              <label className="block mb-2 font-medium text-[#3e1f01]">
+                Your Email
+              </label>
+              <input
+                type="email"
+                required
+                className="input input-bordered w-full mb-4"
+                placeholder="Enter your email"
+              />
 
-                    <button className="btn mt-4 w-fit bg-[#da945a] text-white">
-                      Book Now
-                    </button>
-                  </fieldset>
-                </form>
-              </div>
-            </div>
+              <button className="btn bg-[#4e312d] hover:bg-[#361f1d] text-white w-full mt-2">
+                Book Now
+              </button>
+            </form>
           </div>
         </div>
       </div>
+
       <Toaster />
     </div>
   );

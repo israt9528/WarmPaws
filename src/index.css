@@ -5,9 +5,7 @@
 
 
 @import "tailwindcss";
-@plugin "daisyui" {
-  themes: light --default;
-}
+@plugin "daisyui"; 
 
 
 * {
@@ -15,9 +13,13 @@
 }
 
 a.active {
-  text-decoration: underline;
-  color: #4e312d;
+  color: #db5502;
+  background-color: #f1be94;
+  padding: 5px 10px;
+  border-radius: 18px;
 }
+
+ 
 
 
 @keyframes spin-slow {

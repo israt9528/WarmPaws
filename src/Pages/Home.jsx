@@ -1,27 +1,27 @@
 import React from "react";
 import HeroSlider from "../Components/HeroSlider/HeroSlider";
 import Services from "../Components/Services/Services";
-import WinterCareTips from "../Components/WinterCareTips/WinterCareTips";
 import ExpertVets from "../Components/ExpertVets/ExpertVets";
 import Review from "../Components/Review/Review";
+import NewsLetter from "../Components/NewsLetter/NewsLetter";
 
 const Home = () => {
   return (
-    <div className="bg-[#fdfaf8]">
+    <div className="">
       <section>
         <HeroSlider></HeroSlider>
       </section>
       <section>
-        <Services></Services>
-      </section>
-      <section>
-        <WinterCareTips></WinterCareTips>
+        <Review></Review>
       </section>
       <section>
         <ExpertVets></ExpertVets>
       </section>
       <section>
-        <Review></Review>
+        <Services></Services>
+      </section>
+      <section>
+        <NewsLetter></NewsLetter>
       </section>
     </div>
   );

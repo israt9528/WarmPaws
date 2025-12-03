@@ -3,8 +3,8 @@ import { FaPaw, FaSnowflake, FaHeart, FaShieldAlt } from "react-icons/fa";
 
 const AboutUs = () => {
   return (
-    <section className="bg-[#faeee3] py-16 px-6 md:px-12 lg:px-20 mt-10">
-      <div className="max-w-6xl mx-auto">
+    <section className="bg-[#faeee3] py-16 px-10 md:px-12 lg:px-20 mt-16 rounded-3xl">
+      <div className="lg:w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-12">
           <h2 className="text-4xl md:text-5xl font-bold text-[#db5502] flex justify-center items-center gap-2">

@@ -28,8 +28,8 @@ const ForgetPassword = () => {
       });
   };
   return (
-    <div className="bg-[#fdfaf8] py-30">
-      <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto p-5">
+    <div className=" py-30">
+      <div className="card bg-[#fdfaf8] w-full max-w-sm shrink-0 shadow-2xl mx-auto p-5">
         <h1 className="text-[#4e312d] text-5xl font-bold text-center">
           Reset <span className="text-2xl text-[#aa9997]">your password!</span>
         </h1>
@@ -37,7 +37,7 @@ const ForgetPassword = () => {
         <div className="card-body">
           <form onSubmit={handleResetPassword}>
             <fieldset className="fieldset">
-              <label className="label">Email</label>
+              <label className="label text-black">Email</label>
               <input
                 type="email"
                 value={email}

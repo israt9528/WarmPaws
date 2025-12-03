@@ -1,3 +1,4 @@
+
 [
   {
     "serviceId": 1,
@@ -13,7 +14,7 @@
   },
   {
     "serviceId": 2,
-    "serviceName": "Winter Grooming & Paw Treatment",
+    "serviceName": "Winter Grooming",
     "providerName": "CozyPets Grooming",
     "providerEmail": "hello@cozypets.com",
     "price": 30,
@@ -49,7 +50,7 @@
   },
   {
     "serviceId": 5,
-    "serviceName": "Heated Bed Setup & Comfort Check",
+    "serviceName": "Heated Bed Setup & Comfort",
     "providerName": "WarmNest Pets",
     "providerEmail": "support@warmnest.com",
     "price": 35,
@@ -70,5 +71,78 @@
     "description": "Comprehensive health checkup for pets including skin, coat, and joint care during the cold season.",
     "image": "https://i.ibb.co.com/HpYZcBR1/2bfda56221f46fddfe2b1c0f8214bf51.jpg",
     "category": "Health"
+  },
+  {
+    "serviceId": 7,
+    "serviceName": "Snow-Proof Dog Boot Fitting",
+    "providerName": "PawShield Outfitters",
+    "providerEmail": "support@pawshield.com",
+    "price": 28,
+    "rating": 4.8,
+    "slotsAvailable": 5,
+    "description": "Professional fitting of insulated dog boots to protect paws from ice and salt.",
+    "image": "https://i.ibb.co/gZX82G9W/f7cf7735079381f4d339acedcf23e366.jpg",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 8,
+    "serviceName": "Warm Fur Trim & Dematting",
+    "providerName": "FluffCare Grooming",
+    "providerEmail": "contact@fluffcare.com",
+    "price": 32,
+    "rating": 4.7,
+    "slotsAvailable": 3,
+    "description": "Winter-focused grooming service that removes mats and maintains warm, healthy fur.",
+    "image": "https://i.ibb.co/LzYGLpGT/1c49a7dc23e6e5dbe70835d8553b7693.jpg",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 9,
+    "serviceName": "Winter Relaxation Aroma Spa",
+    "providerName": "CalmPaws Spa",
+    "providerEmail": "spa@calmpaws.com",
+    "price": 42,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Warm stones, gentle aroma therapy, and hydration treatments for winter-stressed pets.",
+    "image": "https://i.ibb.co/C31yxD2W/7b2f4939e3c537d9daed3307247a4b64.jpg",
+    "category": "Spa"
+  },
+  {
+    "serviceId": 10,
+    "serviceName": "Holiday-Themed Pet Photoshoot",
+    "providerName": "SeasonalSnaps Studio",
+    "providerEmail": "studio@seasonalsnaps.com",
+    "price": 55,
+    "rating": 4.8,
+    "slotsAvailable": 2,
+    "description": "Festive indoor and outdoor winter-themed photoshoot setups for memorable pet portraits.",
+    "image": "https://i.ibb.co/fYvqYXhH/3407c2592c55b03c86b5fdfa013d5235.jpg",
+    "category": "Photography"
+  },
+  {
+    "serviceId": 11,
+    "serviceName": "Cozy Blanket & Nest Setup",
+    "providerName": "PetSnug Comforts",
+    "providerEmail": "hello@petsnug.com",
+    "price": 33,
+    "rating": 4.7,
+    "slotsAvailable": 6,
+    "description": "Setting up layered blankets and safe nest environments for pets during cold nights.",
+    "image": "https://i.ibb.co/xrKmXp6/a1a1c2ee81129e1b5cc80bc57007ae69.jpg",
+    "category": "Comfort"
+  },
+  {
+    "serviceId": 12,
+    "serviceName": "Joint Warmth & Mobility Check",
+    "providerName": "FrostCare Veterinary",
+    "providerEmail": "care@frostcarevet.com",
+    "price": 48,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Winter mobility assessment with warming pads and joint-care recommendations.",
+    "image": "https://i.ibb.co/MDn5q80t/73d967d24eebbbca2b2a1d2c94481434.jpg",
+    "category": "Health"
   }
 ]
+

@@ -81,8 +81,8 @@ const Signup = () => {
   };
 
   return (
-    <div className="bg-[#fdfaf8] py-30">
-      <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto p-5">
+    <div className=" py-30">
+      <div className="card bg-[#fdfaf8] w-full max-w-sm shrink-0 shadow-2xl mx-auto p-5">
         <h1 className="text-[#4e312d]  text-5xl font-bold text-center">
           Signup <span className="text-2xl text-[#aa9997]">for free!</span>
         </h1>
@@ -90,7 +90,7 @@ const Signup = () => {
         <div className="card-body">
           <form onSubmit={handleSignup}>
             <fieldset className="fieldset">
-              <label className="label">Your Name</label>
+              <label className="label text-black">Your Name</label>
               <input
                 type="text"
                 name="name"
@@ -98,7 +98,7 @@ const Signup = () => {
                 placeholder="Enter your name"
                 required
               />
-              <label className="label">Photo URL</label>
+              <label className="label text-black">Photo URL</label>
               <input
                 type="text"
                 name="photoURL"
@@ -106,7 +106,7 @@ const Signup = () => {
                 placeholder="Enter your photoURL"
                 required
               />
-              <label className="label">Email</label>
+              <label className="label text-black">Email</label>
               <input
                 type="email"
                 name="email"
@@ -115,7 +115,7 @@ const Signup = () => {
                 required
               />
               <div className="relative">
-                <label className="label">Password</label>
+                <label className="label text-black">Password</label>
                 <input
                   type={show ? "text" : "password"}
                   name="password"

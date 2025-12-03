@@ -33,10 +33,10 @@ const MyProfile = () => {
   };
 
   return (
-    <div className="bg-[#fdfaf8] py-10">
+    <div className="py-10">
       {update ? (
         <div>
-          <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto my-30 p-5">
+          <div className="card bg-[#faeee3] w-full max-w-sm shrink-0 shadow-2xl mx-auto my-30 p-5">
             <h1 className="text-[#4e312d]  text-5xl font-bold text-center">
               Update{" "}
               <span className="text-[#aa9997] text-2xl">
@@ -47,7 +47,7 @@ const MyProfile = () => {
             <div className="card-body">
               <form onSubmit={handleProfileUpdate}>
                 <fieldset className="fieldset">
-                  <label className="label">Your Name</label>
+                  <label className="label text-black">Your Name</label>
                   <input
                     type="text"
                     name="name"
@@ -55,7 +55,7 @@ const MyProfile = () => {
                     placeholder="Enter your name"
                     required
                   />
-                  <label className="label">Photo URL</label>
+                  <label className="label text-black">Photo URL</label>
                   <input
                     type="text"
                     name="photoURL"
@@ -73,7 +73,7 @@ const MyProfile = () => {
         </div>
       ) : (
         <div>
-          <div className="bg-[#fee0d3] card py-10 p-10 shadow-2xl w-fit mx-auto">
+          <div className="bg-[#faeee3] card mt-16 mb-10 p-10 shadow-2xl w-fit mx-auto">
             <img className="w-80 h-80 rounded" src={user.photoURL} alt="" />
             <h1 className="text-[#4e312d] text-4xl font-bold mt-5">
               {user.displayName}

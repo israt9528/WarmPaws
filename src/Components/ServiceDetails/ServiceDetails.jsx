@@ -14,7 +14,7 @@ const ServiceDetails = () => {
   }, [data, id]);
 
   return (
-    <div className="mt-10 bg-[#fdfaf8]">
+    <div className=" mt-25">
       <h1 className="text-[#4e312d] text-5xl font-bold text-center">
         Service Details
       </h1>
