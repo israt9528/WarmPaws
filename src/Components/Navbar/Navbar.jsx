@@ -34,41 +34,40 @@ const Navbar = () => {
 
   const links = (
     <>
-      <div className="font-semibold text-base lg:flex items-center gap-8 text-[#aea6a6] dark:text-gray-300">
-        <NavLink to="/">
-          <li>Home</li>
-        </NavLink>
-        <NavLink to="/services">
-          <li>Services</li>
-        </NavLink>
-        <NavLink to="/about-us">
-          <li>About Us</li>
-        </NavLink>
-        <NavLink to="/contact">
-          <li>Contact</li>
-        </NavLink>
-        {user && (
-          <>
-            <NavLink to="/tips">
-              <li>Winter Care Tips</li>
-            </NavLink>
-            <NavLink to="/myProfile">
-              <li>My Profile</li>
-            </NavLink>
-          </>
-        )}
-      </div>
+      <li>
+        <NavLink to="/">Home</NavLink>
+      </li>
+      <li>
+        <NavLink to="/services">Services</NavLink>
+      </li>
+      <li>
+        <NavLink to="/about-us">About Us</NavLink>
+      </li>
+      <li>
+        <NavLink to="/contact">Contact</NavLink>
+      </li>
+
+      {user && (
+        <>
+          <li>
+            <NavLink to="/tips">Winter Care Tips</NavLink>
+          </li>
+          <li>
+            <NavLink to="/myProfile">My Profile</NavLink>
+          </li>
+        </>
+      )}
     </>
   );
 
   return (
-    <div className="navbar bg-[#faeee3] dark:bg-[#1a0f08] shadow-lg fixed top-0 w-full z-50 transition-colors duration-300 lg:px-30">
+    <div className="navbar bg-[#faeee3] shadow-lg fixed top-0 w-full z-50 transition-colors duration-300 lg:px-30">
       <div className="navbar-start">
         <div className="dropdown">
           <div
             tabIndex={0}
             role="button"
-            className="btn btn-ghost text-white lg:hidden"
+            className="btn btn-ghost text-[#4e312d] lg:hidden"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -85,7 +84,7 @@ const Navbar = () => {
               />
             </svg>
           </div>
-          <ul className="menu menu-sm dropdown-content dark:bg-white text-black rounded-box z-1000 mt-3 w-52 p-4 shadow-lg">
+          <ul className="menu menu-sm dropdown-content bg-white text-[#4e312d] rounded-box z-1000 mt-3 w-52 p-4 shadow-lg">
             {links}
           </ul>
         </div>
@@ -104,16 +103,18 @@ const Navbar = () => {
       </div>
 
       <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1">{links}</ul>
+        <ul className="menu menu-horizontal px-2 text-[#4e312d] font-medium ">
+          {links}
+        </ul>
       </div>
 
       <div className="navbar-end flex items-center gap-3">
         <div className="">
           <button className="relative top-1.5 right-1">
             {dark ? (
-              <MdLightMode size={20} className="text-white" />
+              <MdLightMode size={20} className="text-[#f2701f]" />
             ) : (
-              <MdOutlineDarkMode size={20} className="text-white" />
+              <MdOutlineDarkMode size={20} className="text-[#f2701f]" />
             )}
           </button>
 

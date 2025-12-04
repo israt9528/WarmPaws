@@ -12,12 +12,14 @@
   font-family: "Roboto", sans-serif;
 }
 
-a.active {
+li a.active {
   color: #db5502;
   background-color: #f1be94;
   padding: 5px 10px;
   border-radius: 18px;
 }
+
+
 
  
 
